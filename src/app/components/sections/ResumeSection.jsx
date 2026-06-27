@@ -168,7 +168,7 @@ function ResumeSection() {
 
                     <div className="resume-job">
                       <h4>Software Engineer</h4>
-                      <span>SoundView Technologies</span>
+                      <span>SoundView Technologies — 2022 - 2025</span>
                       <ul>
                         <li>
                           Built full-stack web applications with REST API
@@ -187,7 +187,7 @@ function ResumeSection() {
 
                     <div className="resume-job">
                       <h4>Software Engineer</h4>
-                      <span>Elite Technologies</span>
+                      <span>Elite Technologies — 2021 - 2022</span>
                       <ul>
                         <li>
                           Delivered custom WordPress themes, plugins, and
@@ -206,7 +206,7 @@ function ResumeSection() {
 
                     <div className="resume-job">
                       <h4>Junior Software Engineer</h4>
-                      <span>Seminal Soft</span>
+                      <span>Seminal Soft — 2019 - 2021</span>
                       <ul>
                         <li>Developed and maintained PHP-based websites.</li>
                         <li>

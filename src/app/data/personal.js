@@ -9,7 +9,7 @@ export const personalInfo = {
   availability: "9 AM - 10 PM (Mon - Sat)",
   github: "https://github.com/Afzaal-Web",
   githubUsername: "Afzaal-Web",
-  linkedin: "linkedin.com/in/muhammad-afzaal-3b8bb2177",
+  linkedin: "https://linkedin.com/in/muhammad-afzaal-3b8bb2177",
   tagline:
     "Building scalable web applications, intelligent automation systems, AI-powered solutions, and exceptional digital experiences.",
   heroDescription:
@@ -56,7 +56,7 @@ export const socialLinks = [
   {
     id: "linkedin",
     label: "LinkedIn",
-    href: "linkedin.com/in/muhammad-afzaal-3b8bb2177",
+    href: "https://linkedin.com/in/muhammad-afzaal-3b8bb2177",
     icon: "linkedin",
   },
   {

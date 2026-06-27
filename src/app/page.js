@@ -17,6 +17,7 @@ import GitHubSection from "./components/sections/GitHubSection";
 import Certifications from "./components/sections/Certifications";
 import ResumeSection from "./components/sections/ResumeSection";
 import Contact from "./components/sections/Contact";
+import FloatingWhatsApp from "./components/common/FloatingWhatsApp";
 import Footer from "./components/sections/Footer";
 
 export default function Home() {
@@ -43,6 +44,7 @@ export default function Home() {
 
       <Footer />
       <ScrollToTop />
+      <FloatingWhatsApp />
     </>
   );
 }

@@ -5,7 +5,6 @@
 .resume-card {
   padding: 48px;
   text-align: center;
-  max-width: 700px;
   margin: 0 auto;
 }
 
@@ -92,4 +91,178 @@
 .resume-preview-section ul {
   padding-left: 20px;
   margin: 0;
+}
+
+/* ======================================
+   Resume Paper Preview
+====================================== */
+
+.resume-preview-wrapper {
+  margin-top: 40px;
+  overflow: hidden;
+}
+
+.resume-paper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 48px;
+  background: #ffffff;
+  color: #1f2937;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  text-align: left;
+}
+
+.resume-paper * {
+  color: inherit;
+}
+
+.resume-preview-header {
+  border-bottom: 2px solid #ffb347;
+  padding-bottom: 24px;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.resume-preview-header h2 {
+  margin: 0;
+  font-size: 2rem;
+  color: #0b1026;
+}
+
+.resume-preview-header > p {
+  margin: 10px 0;
+  color: #4b5563;
+  font-size: 1rem;
+}
+
+.resume-contact {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.resume-preview-section {
+  margin-bottom: 36px;
+}
+
+.resume-preview-section:last-child {
+  margin-bottom: 0;
+}
+
+.resume-preview-section h3 {
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #0b1026;
+  border-left: 4px solid #ffb347;
+  padding-left: 12px;
+  margin-bottom: 18px;
+}
+
+.resume-preview-section p {
+  color: #4b5563;
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+.resume-preview-section ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.resume-preview-section li {
+  color: #4b5563;
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+.resume-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.resume-skills-grid > div {
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.resume-skills-grid h4 {
+  color: #111827;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.resume-skills-grid p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.resume-job {
+  border-left: 3px solid #ffb347;
+  padding-left: 18px;
+  margin-bottom: 28px;
+}
+
+.resume-job:last-child {
+  margin-bottom: 0;
+}
+
+.resume-job h4 {
+  margin-bottom: 6px;
+  color: #111827;
+}
+
+.resume-job span {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #ff8c1a;
+  font-weight: 600;
+}
+
+.resume-project-list li strong {
+  color: #111827;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .resume-paper {
+    padding: 28px 20px;
+  }
+
+  .resume-preview-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .resume-contact {
+    flex-direction: column;
+    gap: 6px;
+    align-items: center;
+  }
+
+  .resume-skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-preview-section h3 {
+    font-size: 0.95rem;
+  }
+.resume-card {
+  padding: 16px;
+  text-align: center;
+  margin: 0 auto;
+}
+  .resume-preview-section p,
+  .resume-preview-section li {
+    font-size: 0.9rem;
+  }
 }

@@ -1,11 +1,4 @@
-import { FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 import { personalInfo, navLinks, socialLinks } from "../../data/personal";
-
-const socialIcons = {
-  github: FiGithub,
-  linkedin: FiLinkedin,
-  email: FiMail,
-};
 
 function Footer() {
   return (

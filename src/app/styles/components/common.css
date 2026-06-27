@@ -58,6 +58,7 @@
 
 .loading-logo {
   font-size: 3rem;
+  text-align: center;
   font-weight: 800;
   background: var(--gradient-primary);
   -webkit-background-clip: text;

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect } from "react";
 
 function LoadingScreen() {
   const [hidden, setHidden] = useState(false);
@@ -9,8 +9,11 @@ function LoadingScreen() {
   }, []);
 
   return (
-    <div className={`loading-screen ${hidden ? 'hidden' : ''}`} aria-hidden={hidden}>
-      <div className="loading-logo">MA</div>
+    <div
+      className={`loading-screen ${hidden ? "hidden" : ""}`}
+      aria-hidden={hidden}
+    >
+      <div className="loading-logo">Muhammad Afzaal</div>
       <div className="loading-bar">
         <div className="loading-bar-fill" />
       </div>

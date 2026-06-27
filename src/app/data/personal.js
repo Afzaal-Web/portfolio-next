@@ -29,6 +29,7 @@ export const personalInfo = {
     "Full-Stack Developer",
     "WordPress Developer",
     "React Developer",
+    "NEXT JS Developer",
     "AI Solutions Builder",
     "Database Engineer",
   ],
